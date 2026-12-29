@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>怪獸對打機 Ver.1~Ver.5 — M5Stack Chain Captain 一鍵安裝</title>
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <style>
+    :root {
+      --bg: #0f1422;
+      --panel: #172033;
+      --border: #4b6587;
+      --accent: #ffd400;
+      --cyan: #40f4ff;
+      --lcd-bg: #a3b392;
+      --lcd-fg: #1c2419;
+      --text: #eef3f8;
+      --muted: #93a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #1d2942 0%, var(--bg) 65%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 48px;
+    }
+    .wrap { width: 100%; max-width: 640px; }
+    .card {
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 212, 0, 0.14);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+    }
+    h1 { margin: 12px 0 8px; font-size: 26px; line-height: 1.3; }
+    .sub { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0 0 20px; }
+    .lcd-banner {
+      background: var(--lcd-bg);
+      color: var(--lcd-fg);
+      border: 4px solid #2b3528;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 22px;
+      box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.28);
+    }
+    .install-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      padding: 18px;
+      background: rgba(10, 14, 24, 0.55);
+      border: 1px dashed var(--cyan);
+      border-radius: 12px;
+    }
+    esp-web-install-button {
+      --esp-tools-button-color: #ffd400;
+      --esp-tools-button-text-color: #101424;
+      --esp-tools-button-border-radius: 10px;
+    }
+    .note { color: var(--muted); font-size: 12px; text-align: center; line-height: 1.5; }
+    h2 { font-size: 17px; color: var(--cyan); margin: 0 0 12px; }
+    .keys {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .key-item {
+      background: rgba(12, 17, 29, 0.7);
+      border: 1px solid #30425d;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .key-name { font-weight: 700; display: block; margin-bottom: 2px; }
+    .k-red { color: #ff6b6b; }
+    .k-yel { color: #ffd43b; }
+    .k-grn { color: #69db7c; }
+    .k-blu { color: #4dabf7; }
+    ol { margin: 0; padding-left: 20px; color: #dbe5f1; font-size: 14px; line-height: 1.75; }
+    .warn {
+      background: rgba(255, 107, 107, 0.1);
+      border-left: 4px solid #ff6b6b;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #ffd0d0;
+      margin-top: 14px;
+      line-height: 1.55;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <span class="badge">M5Stack Chain Captain 專用 • 免裝 Arduino IDE</span>
+      <h1>經典黑白怪獸對打機 Ver.1～Ver.5</h1>
+      <p class="sub">
+        完整收錄 5 代 5 顆數碼蛋、70 隻元祖點陣怪獸、70 種專屬攻擊彈、三口進食動畫、5 回合擋球訓練與能量條對戰，並支援 Wi-Fi 遠端自動 OTA 更新！
+      </p>
+
+      <div class="lcd-banner">
+        DIGITAL MONSTER Ver.1 ~ Ver.5<br/>
+        240×240 RETRO LCD • 70 MONSTERS • WI-FI OTA READY
+      </div>
+
+      <div class="install-box">
+        <esp-web-install-button manifest="./manifest.json">
+          <button slot="activate" style="background:#ffd400;color:#101424;font-weight:800;font-size:16px;padding:14px 28px;border:none;border-radius:10px;cursor:pointer;">
+            ⚡ 一鍵安裝怪獸對打機 (USB-C)
+          </button>
+          <span slot="unsupported" style="color:#ff6b6b;font-size:14px;">
+            請使用電腦版 <strong>Chrome</strong> 或 <strong>Edge</strong> 瀏覽器開啟此頁面以透過 USB 安裝。
+          </span>
+        </esp-web-install-button>
+        <div class="note">
+          請使用<strong>電腦版 Chrome / Edge</strong>，將 M5Stack Chain Captain 接上 USB-C 傳輸線後點擊上方按鈕。<br/>
+          若沒看到連接埠，請先按住機器左上角紅色鍵不放再插上 USB（進入下載模式）。
+        </div>
+      </div>
+
+      <div class="warn">
+        <strong>注意：</strong>首次透過 USB 燒錄會將裝置目前的韌體替換為本怪獸對打機。若未來想換回官方韌體或其他程式，隨時皆可透過 USB 重新燒錄，不會鎖住硬體。
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>實體四鍵操作說明</h2>
+      <div class="keys">
+        <div class="key-item">
+          <span class="key-name k-yel">◀ 黃鍵 PREV (左下)</span>
+          向左切換圖示 / 選項；訓練往上擋；<strong>長按 0.8 秒</strong>開 SYS 選單
+        </div>
+        <div class="key-item">
+          <span class="key-name k-blu">▶ 藍鍵 NEXT (右下)</span>
+          向右切換圖示 / 選項；訓練往下擋；<strong>長按 0.8 秒</strong>開 SYS 選單
+        </div>
+        <div class="key-item">
+          <span class="key-name k-grn">✔ 綠鍵 OK (右上)</span>
+          確認執行 / 選蛋領養 / 戰鬥集氣鎖定 / 待機切換時鐘
+        </div>
+        <div class="key-item">
+          <span class="key-name k-red">● 紅鍵 ON/HOME (左上)</span>
+          短按一下：取消返回上一頁 / 待機撫摸互動
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Wi-Fi 遠端自動更新（以後改版免插線）</h2>
+      <ol>
+        <li>長按 <strong>黃鍵或藍鍵</strong> 0.8 秒進入 <code>SYS</code> 選單，切換到 <strong><code>NET</code></strong> 按綠鍵 <strong><code>OK</code></strong>。</li>
+        <li>用手機連上機器開啟的 Wi-Fi 熱點 <strong><code>Digimon-Setup</code></strong>，輸入家中或手機 2.4GHz 熱點名稱與密碼儲存。</li>
+        <li>之後只要進 <code>SYS → OTA</code> 按綠鍵 <strong><code>OK</code></strong>，即可自動偵測新版並線上升級，<strong>怪獸存檔與 70 隻圖鑑完整保留！</strong></li>
+      </ol>
+    </div>
+  </div>
+</body>
+</html>
