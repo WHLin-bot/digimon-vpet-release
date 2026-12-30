@@ -1,6 +1,6 @@
 {
   "name": "Digital Monster Ver.1~Ver.5 (M5Stack Chain Captain)",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "new_install_prompt_erase": false,
   "builds": [
     {
